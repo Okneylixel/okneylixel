@@ -1,7 +1,5 @@
 ## Hello there. I'm Lex
 <br />
-<br />
-<br />
 
 ### Contact me:
 
